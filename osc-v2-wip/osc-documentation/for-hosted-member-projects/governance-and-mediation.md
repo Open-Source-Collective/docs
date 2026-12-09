@@ -30,4 +30,4 @@ Please see the above. Email us immediately at hello@oscollective.org.&#x20;
 
 No. OSC holds funds on behalf of communities. We will work with you if you can show that multiple members of your team are interested in a fork. However, OSC does not make arbitration decisions, and we are not professional mediators.&#x20;
 
-Please see our [Terms of Fiscal Sponsorship](https://docs.oscollective.org/getting-started/terms-of-fiscal-sponsorship), the Termination section, for more information on how we manage funds if we decide to terminate our agreement with your collective due to unresolvable issues.&#x20;
+Please see our [Terms of Fiscal Sponsorship](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md), the Termination section, for more information on how we manage funds if we decide to terminate our agreement with your collective due to unresolvable issues.&#x20;

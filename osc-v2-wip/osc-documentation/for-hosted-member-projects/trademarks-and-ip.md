@@ -58,7 +58,7 @@ If you're interested in registering or transferring a trademark through OSC, ple
 
 ### Will OSC own our intellectual property?
 
-Per[ our Fiscal Sponsorship Agreement,](https://docs.oscollective.org/legal/terms-of-fiscal-sponsorship) you retain ownership of all your project's intellectual property. If you would like us to hold non-monetary assets, such as trademarks, please reach out.
+Per[ our Fiscal Sponsorship Agreement,](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md) you retain ownership of all your project's intellectual property. If you would like us to hold non-monetary assets, such as trademarks, please reach out.
 
 ### Why might an open source project want to register a trademark?
 
@@ -106,7 +106,7 @@ If you are moving to another fiscal host or starting your own legal entity, and 
 
 If the project is shutting down completely, or you don’t have a successor entity to which we are allowed to transfer assets, we will allow the trademarks to lapse.
 
-If your Collective runs out of money and can’t (or doesn’t want to) pay the trademark renewal fees after 5 years (the first time) or 10 years (thereafter), we will allow the trademark to lapse. (See OSC’s [terms of fiscal sponsorship](https://docs.google.com/document/u/1/d/e/2PACX-1vQbiyK2Fe0jLdh4vb9BfHY4bJ1LCo4Qvy0jg9P29ZkiC8y_vKJ_1fNgIbV0p6UdvbcT8Ql1gVto8bf9/pub) section 6 for more details about termination).
+If your Collective runs out of money and can’t (or doesn’t want to) pay the trademark renewal fees after 5 years (the first time) or 10 years (thereafter), we will allow the trademark to lapse. (See OSC’s [terms of fiscal sponsorship](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md) section 6 for more details about termination).
 
 ### How can I learn more?
 

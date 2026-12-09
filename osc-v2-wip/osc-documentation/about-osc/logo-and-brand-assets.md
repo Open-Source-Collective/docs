@@ -40,4 +40,4 @@ If you need to refer or link to Open Source Collective, please direct links to h
 
 ### **Will OSC own our intellectual property?**
 
-Per[ our Fiscal Sponsorship Agreement,](https://docs.oscollective.org/legal/terms-of-fiscal-sponsorship) your project will retain ownership of your project's intellectual property. If you would like us to hold non-monetary assets, such as trademarks, please reach out.
+Per[ our Fiscal Sponsorship Agreement,](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md) your project will retain ownership of your project's intellectual property. If you would like us to hold non-monetary assets, such as trademarks, please reach out.

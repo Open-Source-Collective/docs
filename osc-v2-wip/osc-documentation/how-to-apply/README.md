@@ -11,7 +11,7 @@ Thinking about joining Open Source Collective (OSC)? Awesome! Before you submit 
 Make sure you've:
 
 1. Read our [Terms of Fiscal Sponsorship Agreement](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md)
-2. Review our [fees](https://docs.oscollective.org/getting-started/fees) so that you understand the costs involved
+2. Review our [fees](../welcome-and-introduction-to-osc/fees.md) so that you understand the costs involved
 3. Checked that you meet our [eligibility requirements ](../interested-in-joining-osc/acceptance-criteria.md)and will follow the [Open Collective](https://docs.opencollective.com/help/about/community-guidelines)[ Community Guidelines](https://docs.opencollective.com/help/about/community-guidelines)
 4. Have, preferably, 2 community members ready to be added as[ admins](https://docs.opencollective.com/help/collectives/core-contributors) on the Open Collective page. Admins have full permissions to manage settings, approve expenses, and manage the budget.
 

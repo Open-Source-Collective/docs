@@ -23,7 +23,7 @@ Open Source Collective will be the legally designated organization entering into
 OSC is the legal and financial home of our hosted member projects. If you would like to support a project or collective on behalf of your company, we can:
 
 * Register as a vendor to your organization, issue invoices, and manage payments on your behalf.
-* Provide support to manage your financial contributions over the course of the year, similar to [Funds](https://docs.oscollective.org/how-it-works/supporting-projects/funds-for-open-source).
+* Provide support to manage your financial contributions over the course of the year, similar to [Funds](../for-donors-companies-organizations-and-individuals/understanding-the-types-of-funds-we-handle.md).
 * Issue template agreements for general or event-specific sponsorship.
 
 ***

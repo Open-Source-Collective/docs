@@ -22,7 +22,7 @@ If your project is currently with another organization that does not use Open Co
 
 Please be sure to communicate your plans to us [within your application](https://opencollective.com/create/opensource) and your current organization in advance of your application to ensure a smooth transition.
 
-Once you have tied up any loose ends with your current host, they can transfer the funds to us electronically. We can issue an invoice to them and sign agreements if needed. Our normal[ fees](https://docs.oscollective.org/getting-started/fees) apply to funds transferred in.
+Once you have tied up any loose ends with your current host, they can transfer the funds to us electronically. We can issue an invoice to them and sign agreements if needed. Our normal<a href="../welcome-and-introduction-to-osc/fees.md" target="_blank"> fees</a> apply to funds transferred in.
 
 ***
 

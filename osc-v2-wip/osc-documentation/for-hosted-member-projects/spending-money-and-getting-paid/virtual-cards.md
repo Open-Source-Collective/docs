@@ -28,7 +28,7 @@ OSC reviews each virtual card request individually. When determining eligibility
 
 ## **Requirements**
 
-* All transactions should comply with normal usage of initiative funds as outlined in OSC's [Terms of Fiscal Sponsorship](https://app.gitbook.com/o/-LWSZizNMEjL8_DrMNdF/s/-M9Neg20-zKzu0MhF2d2/getting-started/terms)
+* All transactions should comply with normal usage of initiative funds as outlined in OSC's [Terms of Fiscal Sponsorship](../../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md)
 * All purchases must comply with OSC’s [Expense Policies and Limitations ](expense-policies-and-limitations.md)
 * Cards that have not been used for more than 15 months will be frozen.
 * A receipt must be submitted for every transaction. If a receipt is not submitted within 30 days, the card will be frozen until the receipt is provided.

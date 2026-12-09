@@ -91,7 +91,7 @@ The OSC team works behind the scenes to support our hosted member projects, main
 
 ## Our Code of Conduct
 
-OSC uses the general Open Collective [Community Guidelines](https://docs.opencollective.com/help/about/the-open-collective-way/community-guidelines). We also have a Terms of Service available [here](https://docs.oscollective.org/getting-started/terms-of-fiscal-sponsorship). Please take a look at them!
+OSC uses the general Open Collective [Community Guidelines](https://docs.opencollective.com/help/about/the-open-collective-way/community-guidelines). We also have a Terms of Service available [here](../welcome-and-introduction-to-osc/terms-of-fiscal-sponsorship.md). Please take a look at them!
 
 ***
 
