@@ -1,0 +1,29 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Open Source Collective
+  structure:
+    - type: section
+      key: section-1
+      title: Documentation
+      path: osc-v2-wip
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: OSC Documentation
+          path: osc-documentation
+          default: true
+          content:
+            directory: ./osc-documentation
+    - type: section
+      key: section-2
+      title: Resources
+      path: resources
+      children:
+        - type: space
+          key: space-2
+          title: OSC Resources
+          path: osc-guide
+          default: true
+          content:
+            directory: ./resources/osc-guide
