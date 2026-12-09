@@ -14,7 +14,7 @@ site:
           path: osc-documentation
           default: true
           content:
-            directory: ./osc-documentation
+            directory: ./osc-v2-wip/osc-documentation
     - type: section
       key: section-2
       title: Resources
